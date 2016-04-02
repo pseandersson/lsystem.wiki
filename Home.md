@@ -1,8 +1,9 @@
 # Welcome to the lsystem wiki!
 The lsystem repository provides a simple implemntation of Lindermayer System, or [L-System](https://en.wikipedia.org/wiki/L-system) in [python](http://www.python.org).
 L-System's are commonly used to create procedural geometries such as trees and plants and could be utilized to much more.
-
 The python code is developed upon the [NumPy](http://www.numpy.org) and [pyglet](https://bitbucket.org/pyglet/pyglet/wiki/Home) python-libraries, where the first is to make simple math operations and the latter is for visualization.
+
+![](https://github.com/pseandersson/lsystem/blob/wiki-resources/images/Flower.png?raw=true)
 
 ## Current features (example)
 * Simple L-System (F->F+fF-fF-)
