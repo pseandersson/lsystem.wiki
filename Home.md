@@ -14,13 +14,13 @@ The python code is developed upon the [NumPy](http://www.numpy.org) and [pyglet]
 * Polygons (FFff{fff-ff-f})
 * Stochastic rules (F-prob0.5->FF[+F+F+F]; F-prob0.5->FF[-F-F-F])
 * Conditional (a< b > c -> ABC)
+* Parametric description (A(x,y):x+y>0->A(x+1,y*0.5)F(0.5*(x+y))
 
 ### Visualizer
 * View-manipulator (zoom, rotate,pan)
 * Lines, Polygon
 
 ## TODO
-* Parametric description (A(x,y):x+y>0->A(x+1,y*0.5)F(0.5*(x+y))
 * Tesselation of L-System
 * UV/Material
 * Export to Alembic
